@@ -1,0 +1,24 @@
+Output: Gerber X2 Files
+Type  : GerberX2
+From  : Variant [[No Variations]] of Project [C26_BOARD_V1.2.0.PrjPcb]
+   Generated File[BOARD_C26_V1.2.0_4Layer_Copper_Signal_Top.gbr]
+   Generated File[BOARD_C26_V1.2.0_4Layer_Copper_Signal_1.gbr]
+   Generated File[BOARD_C26_V1.2.0_4Layer_Copper_Signal_2.gbr]
+   Generated File[BOARD_C26_V1.2.0_4Layer_Copper_Signal_Bot.gbr]
+   Generated File[BOARD_C26_V1.2.0_4Layer_Legend_Top.gbr]
+   Generated File[BOARD_C26_V1.2.0_4Layer_Legend_Bot.gbr]
+   Generated File[BOARD_C26_V1.2.0_4Layer_Soldermask_Top.gbr]
+   Generated File[BOARD_C26_V1.2.0_4Layer_Soldermask_Bot.gbr]
+   Generated File[BOARD_C26_V1.2.0_4Layer_Paste_Top.gbr]
+   Generated File[BOARD_C26_V1.2.0_4Layer_Paste_Bot.gbr]
+   Generated File[BOARD_C26_V1.2.0_4Layer_Profile.gbr]
+   Generated File[BOARD_C26_V1.2.0_4Layer_NPTH_Drill.gbr]
+   Generated File[BOARD_C26_V1.2.0_4Layer_PTH_Drill.gbr]
+   Generated File[BOARD_C26_V1.2.0_4Layer.EXTREP]
+   Generated File[BOARD_C26_V1.2.0_4Layer.REP]
+
+
+Files Generated   : 15
+Documents Printed : 0
+
+Finished Output Generation At 11:51:41 PM On 10/4/2025

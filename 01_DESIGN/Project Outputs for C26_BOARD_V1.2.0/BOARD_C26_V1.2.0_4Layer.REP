@@ -1,0 +1,275 @@
+*************************************************************
+FileName = BOARD_C26_V1.2.0_4Layer.GBR
+AutoAperture = True
+*************************************************************
+Generating : L1_SIG
+      File : BOARD_C26_V1.2.0_4Layer_Copper_Signal_Top.gbr
+
+    Adding Layer      : L1_SIG
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D10
+    D11
+    D12
+    D13
+    D14
+    D15
+    D16
+    D17
+    D18
+    D19
+    D20
+    D21
+    D22
+    D23
+    D24
+    D25
+    D26
+    D27
+    D28
+    D29
+    D30
+    D31
+    D32
+    D33
+    D34
+    D35
+    D36
+*************************************************************
+
+*************************************************************
+Generating : L2_GND
+      File : BOARD_C26_V1.2.0_4Layer_Copper_Signal_1.gbr
+
+    Adding Layer      : L2_GND
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D30
+    D32
+    D33
+    D34
+    D35
+    D36
+*************************************************************
+
+*************************************************************
+Generating : L3_PWR
+      File : BOARD_C26_V1.2.0_4Layer_Copper_Signal_2.gbr
+
+    Adding Layer      : L3_PWR
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D26
+    D27
+    D30
+    D32
+    D33
+    D34
+    D35
+    D36
+*************************************************************
+
+*************************************************************
+Generating : L4_SIG
+      File : BOARD_C26_V1.2.0_4Layer_Copper_Signal_Bot.gbr
+
+    Adding Layer      : L4_SIG
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D14
+    D15
+    D26
+    D27
+    D28
+    D29
+    D30
+    D31
+    D32
+    D33
+    D34
+    D35
+    D36
+    D37
+*************************************************************
+
+*************************************************************
+Generating : Top Overlay
+      File : BOARD_C26_V1.2.0_4Layer_Legend_Top.gbr
+
+    Adding Layer      : Top Overlay
+
+
+Used DCodes :
+    D38
+    D39
+    D40
+    D41
+    D42
+    D43
+    D44
+    D45
+    D46
+    D47
+*************************************************************
+
+*************************************************************
+Generating : Bottom Overlay
+      File : BOARD_C26_V1.2.0_4Layer_Legend_Bot.gbr
+
+    Adding Layer      : Bottom Overlay
+
+
+Used DCodes :
+    D38
+    D40
+    D41
+    D43
+*************************************************************
+
+*************************************************************
+Generating : Top Solder
+      File : BOARD_C26_V1.2.0_4Layer_Soldermask_Top.gbr
+
+    Adding Layer      : Top Solder
+
+    Adding Layer      : L1_SIG
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D48
+    D49
+    D50
+    D51
+    D52
+    D53
+    D54
+    D55
+    D56
+    D57
+    D58
+    D59
+    D60
+    D61
+    D62
+    D63
+    D64
+    D65
+    D66
+    D67
+    D68
+*************************************************************
+
+*************************************************************
+Generating : Bottom Solder
+      File : BOARD_C26_V1.2.0_4Layer_Soldermask_Bot.gbr
+
+    Adding Layer      : Bottom Solder
+
+    Adding Layer      : L4_SIG
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D52
+    D53
+    D62
+    D63
+    D64
+    D65
+    D66
+    D67
+    D68
+    D69
+*************************************************************
+
+*************************************************************
+Generating : Top Paste
+      File : BOARD_C26_V1.2.0_4Layer_Paste_Top.gbr
+
+    Adding Layer      : Top Paste
+
+    Adding Layer      : L1_SIG
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D10
+    D11
+    D12
+    D13
+    D14
+    D15
+    D16
+    D17
+    D18
+    D19
+    D20
+    D21
+    D22
+    D25
+*************************************************************
+
+*************************************************************
+Generating : Bottom Paste
+      File : BOARD_C26_V1.2.0_4Layer_Paste_Bot.gbr
+
+    Adding Layer      : Bottom Paste
+
+    Adding Layer      : L4_SIG
+
+    Adding Layer      : Multi-Layer
+
+
+Used DCodes :
+    D14
+    D15
+    D37
+*************************************************************
+
+*************************************************************
+Generating : Profile
+      File : BOARD_C26_V1.2.0_4Layer_Profile.gbr
+
+
+Used DCodes :
+    D70
+*************************************************************
+
+*************************************************************
+Generating : Non-plated through-hole drill file
+      File : BOARD_C26_V1.2.0_4Layer_NPTH_Drill.gbr
+
+
+Used DCodes :
+    D71
+*************************************************************
+
+*************************************************************
+Generating : Plated through-hole drill file
+      File : BOARD_C26_V1.2.0_4Layer_PTH_Drill.gbr
+
+
+Used DCodes :
+    D72
+    D73
+    D74
+    D75
+    D76
+*************************************************************
+

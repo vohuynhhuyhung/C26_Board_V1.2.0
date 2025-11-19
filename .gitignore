@@ -1,0 +1,4 @@
+# Ignore all Altium History folders
+**/History/
+**/Project Logs for C26_BOARD_V1/
+**/__Previews/
